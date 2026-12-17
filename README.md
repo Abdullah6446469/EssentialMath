@@ -1,12 +1,12 @@
 # Essentials of Mathematical Methods
 ## About
-This repo contains my online evolving two-volume book **Essentials of Mathematical Methods**.\
+The upstream project contains the two-volume book **Essentials of Mathematical Methods**.\
 **Vol-1 Foundations and Principles** surveys foundations and principles in applied math and statistical modeling methods, including linear algebra, matrix analysis, optimization, statistics, and dynamical systems.  The volume takes an approach that resembles many math and CS theory textbooks. Each section starts with basic concepts, motivations and definitions, then important properties in Lemma, Theorem, and Corollary (with proof), and then computational procedures summarized in Methods and Algorithms. I believe this approach can help distinguish different concepts and state important results in a clean and organized manner. \
 **Vol-2 Statistical learning and Deep learning** surveys Foundations, algorithms, and recent developments in statistical learning, deep learning, and reinforcement learning. Their applications in natural language processing, speech and speaker recognition, etc. are demonstrated.
 
-I am hoping this book can be beneficial to you, either you are preparing for interviews or you are doing machine learning applications and research.
+The book covers mathematical foundations, statistical learning, deep learning, and related applications for study and reference.
 
-This book is **free**.
+The original project describes the book as free to access; permissions for reuse are determined by the upstream project.
 If you have any questions or suggestions, you can create a pull request or send me an email at yangyutu123@gmail.com
 <p align="center">
 <img src="./cover_v4.PNG" width="360" height="450">
