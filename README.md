@@ -1,7 +1,9 @@
 # Essentials of Mathematical Methods
+
+> **Attribution:** This repository is a fork of [yangyutu/EssentialMath](https://github.com/yangyutu/EssentialMath). The book, PDFs, and original code are the upstream author's work; I did not author or maintain them. Use the upstream repository as the authoritative source and check its terms before reusing the material.
 ## About
 The upstream project contains the two-volume book **Essentials of Mathematical Methods**.\
-**Vol-1 Foundations and Principles** surveys foundations and principles in applied math and statistical modeling methods, including linear algebra, matrix analysis, optimization, statistics, and dynamical systems.  The volume takes an approach that resembles many math and CS theory textbooks. Each section starts with basic concepts, motivations and definitions, then important properties in Lemma, Theorem, and Corollary (with proof), and then computational procedures summarized in Methods and Algorithms. I believe this approach can help distinguish different concepts and state important results in a clean and organized manner. \
+**Vol-1 Foundations and Principles** surveys foundations and principles in applied math and statistical modeling methods, including linear algebra, matrix analysis, optimization, statistics, and dynamical systems.  The volume takes an approach that resembles many math and CS theory textbooks. Each section starts with basic concepts, motivations and definitions, then important properties in Lemma, Theorem, and Corollary (with proof), and then computational procedures summarized in Methods and Algorithms. The original text distinguishes concepts and states results through definitions, formal statements, proofs, and computational procedures. \
 **Vol-2 Statistical learning and Deep learning** surveys Foundations, algorithms, and recent developments in statistical learning, deep learning, and reinforcement learning. Their applications in natural language processing, speech and speaker recognition, etc. are demonstrated.
 
 The book covers mathematical foundations, statistical learning, deep learning, and related applications for study and reference.
